@@ -8,5 +8,7 @@ public class Node {
 
     public Node(int key){
         data = key;
+        left = null;
+        right = null;
     }
 }
