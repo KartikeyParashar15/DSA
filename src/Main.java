@@ -13,8 +13,8 @@ public class Main {
         node.right.left = new Node(10);
         node.right.right = new Node(11);
 
-        PreorderTraversal in = new PreorderTraversal();
-        List<Integer> list = in.preorder(node);
+        InorderIterativeTraversal in = new InorderIterativeTraversal();
+        List<Integer> list = in.inorder(node);
 
         for(int num : list){
             System.out.println(num + " ");

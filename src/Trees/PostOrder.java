@@ -9,8 +9,8 @@ public class PostOrder {
         if(node == null){
             return;
         }
-        recursivePostOrder(node.right, list);
         recursivePostOrder(node.left, list);
+        recursivePostOrder(node.right, list);
         list.add(node.data);
     }
 
