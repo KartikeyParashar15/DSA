@@ -1,14 +1,31 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import Trees.*;
+
+import java.util.List;
+import java.util.Stack;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {//TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        Node node = new Node(1);
+        node.left = new Node(2);
+        node.right = new Node(5);
+        node.left.left = new Node(4);
+        node.left.right = new Node((3));
+        node.right.left = new Node(10);
+        node.right.right = new Node(11);
+        node.right.right.left = new Node(12);
+        node.right.right.left.left = new Node(12);
+
+
+        ZigZagTraversal in = new ZigZagTraversal();
+       List<List<Integer>> res =  in.zigZag(node);
+       for(List<Integer> ans1 : res){
+           for(int i : ans1){
+               System.out.print(i + " ");
+           }
         }
+
     }
+
+
 }
