@@ -13,17 +13,19 @@ public class Main {
         node.left.right = new Node((3));
         node.right.left = new Node(10);
         node.right.right = new Node(11);
-        node.right.right.left = new Node(12);
-        node.right.right.left.left = new Node(12);
+
+        Node root = new Node(15);
+        root.left = new Node(8);
+        root.right = new Node(20);
+        root.left.left = new Node(4);
+        root.left.right = new Node((11));
+        root.right.left = new Node(18);
+        root.right.right = new Node(22);
 
 
-        ZigZagTraversal in = new ZigZagTraversal();
-       List<List<Integer>> res =  in.zigZag(node);
-       for(List<Integer> ans1 : res){
-           for(int i : ans1){
-               System.out.print(i + " ");
-           }
-        }
+        BinarySearchTree in = new BinarySearchTree();
+        int ans=  in.bst(root, 50);
+        System.out.println(ans);
 
     }
 
